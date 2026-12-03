@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/14.txt
-! Checksum: 0577A4RfqMsU70S0GwOTaw
-! Diff-Path: ../patches/14/14-s-1796210101-3600.patch
+! Checksum: ZpHQDNmzp8X51shXpm4SmQ
+! Diff-Path: ../patches/14/14-s-1796217243-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.88.62
-! TimeUpdated: 2026-12-02T11:11:28+00:00
+! Version: 2.2.88.64
+! TimeUpdated: 2026-12-02T13:11:18+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2687,6 +2687,7 @@ wagner-polska.com.pl,dofirmy.pl,planetaklockow.pl,sklep.tuden.com,centrumfotelik
 !
 ! NOTE: Regular rules
 !
+tenma.cloud##div[aria-labelledby="cookie-notice-title"]
 ultahost.com#$?##uh-cookie-bar { remove: true; }
 iptv-deck.com###zs-consent
 kinguin.net#$#.fixed.backdrop-blur-sm:has(a[href^="https://cookiepedia.co.uk/"]) { display: none !important; }
@@ -20352,6 +20353,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248458
+@@||accounts.lidl.com/themes/omnichannelregistration/assets/cookie-banner-$domain=accounts.lidl.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248437
 ditur.fr#@##cookie-popup
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248633
@@ -54692,8 +54695,6 @@ instagram.com##._aagw:empty
 !
 !
 !
-! https://github.com/AdguardTeam/AdguardFilters/issues/248311
-virustotal.com#%#//scriptlet('hide-in-shadow-dom', 'span[slot="header"] > div + a[href="https://docs.virustotal.com/reference/overview"], span[slot="header"] > div.fw-bold.hstack:has(~ a[href="https://docs.virustotal.com/reference/overview"])')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248301
 onedio.com##article > div:has(> div.my-4 > section > nav[aria-label="İlgili yayın akışı bağlantıları"])
 onedio.com##article > a.kesfet_promotion ~ section.entry--oio-embed
