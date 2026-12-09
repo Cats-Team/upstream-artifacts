@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/3.txt
-! Checksum: JOhXlE2ttSKHRfHS4+nQzA
-! Diff-Path: ../patches/3/3-s-1796710586-3600.patch
+! Checksum: d2Jp9oFM7r0GL+/pqqERaw
+! Diff-Path: ../patches/3/3-s-1796760772-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.17.27
-! TimeUpdated: 2026-12-08T06:12:12+00:00
+! Version: 2.1.17.33
+! TimeUpdated: 2026-12-08T20:08:37+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -566,6 +566,8 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||dm.slim01.jp^
+||t.fullres.net^
 ||stats.bingr.one^
 ||wstats.cyou^
 ||pv-track.pxtrkapp.com^
@@ -119267,6 +119269,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||stats.eddycode.dev^
 ||stats.edlinkremote.com^
 ||stats.elcrucerista.es^
+||stats.eliasruiz.com^
 ||stats.empor.fi^
 ||stats.epaulis.fr^
 ||stats.eprojekt.design^
@@ -519951,6 +519954,10 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||mmopixel.com/fuiy/
+||atlassian.net/gateway/api/telemetry|
+||eyebuydirect.com/conversion/log?
+||soundcore.com/metrics?
 ||ldplayer.net/api/visitor-signal|
 ||subsplease.org/analytics
 ||french-stream.net/hists/
@@ -528397,7 +528404,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
-||beacon.logging.zozo.com^
+||logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
@@ -535241,6 +535248,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||hospitablehall.com^
 ||hospitablehat.com^
 ||hostchutney.com^
+||hotelcloset.com^
 ||housewheels.com^
 ||howdoesthislook.com^
 ||howglam.com^
@@ -535263,6 +535271,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||ideamornings.com^
 ||idlecollect.com^
 ||idsmodules.com^
+||iguanaowners.com^
 ||illinvention.com^
 ||illustriousoatmeal.com^
 ||imagebuffer.com^
@@ -535379,6 +535388,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||lamplow.com^
 ||landkarts.com^
 ||landlordspy.com^
+||landsizes.com^
 ||landsuites.com^
 ||landwestern.com^
 ||largebrass.com^
