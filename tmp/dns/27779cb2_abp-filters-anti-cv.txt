@@ -1,9 +1,9 @@
 ! url: https://easylist-downloads.adblockplus.org/abp-filters-anti-cv.txt
 [Adblock Plus 3.1]
-! Checksum: RZSfWHJawF1ML+2hGKJMEg
-! Version: 202612082242
+! Checksum: wnzj2qNs3p3oPHVG/Ow27w
+! Version: 202612090852
 ! Title: ABP filters
-! Last modified: 08 Dec 2026 22:42 UTC
+! Last modified: 09 Dec 2026 08:52 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -573,6 +573,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||amongstmask.com^
 ||amongwhosushi.com^
 ||amusedanswer.com^
+||amusedaspen.mobi^
 ||amusedaster.me^
 ||amuseddish.com^
 ||amusedflower.info^
@@ -635,6 +636,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||bestangle.me^
 ||bestangle.pro^
 ||bestdahlia.com^
+||bestzebra.mobi^
 ||betterbonnet.pro^
 ||betterbonnet.tech^
 ||betterlion.org^
@@ -712,6 +714,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||carefulbasket.com^
 ||carefulcoffee.info^
 ||carefulcoffee.org^
+||carefulpearl.com^
 ||carefultiger.com^
 ||carefulwater.com^
 ||caringalloy.com^
@@ -766,6 +769,8 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||clearparcel.pro^
 ||clearrobin.com^
 ||cleverbasin.com^
+||cleverdonut.biz^
+||cleverdonut.pro^
 ||cloudyagate.com^
 ||cloudybamboo.com^
 ||cloudyband.com^
@@ -774,6 +779,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||cloudylinen.biz^
 ||coastbranch.mobi^
 ||coastspark.pro^
+||colorfulalmond.com^
 ||colorfulsunset.com^
 ||colourpike.com^
 ||comannualrallybran.com^
@@ -924,6 +930,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||fairpatch.com^
 ||falconcave.com^
 ||falcondrizzle.mobi^
+||famousrabbit.com^
 ||fancybagel.org^
 ||fancyotter.info^
 ||fancyotter.me^
@@ -1568,6 +1575,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||verythekit.com^
 ||video-loads.com^
 ||videovein.com^
+||violetbrook.mobi^
 ||violetdrizzle.info^
 ||violetdrizzle.mobi^
 ||violettrail.info^
@@ -3821,6 +3829,10 @@ nhentai.to#$#hide-if-matches-xpath '//a[contains(@rel,"sponsored")][parent::body
 1xxx-tube.com,asssex-hd.com,bigcockfreetube.com,bigdickwishes.com,enjoyfuck.com,fuckmonstercock.com,gobigtitsporn.com,gofetishsex.com,hard-tubesex.com,hd-analporn.com,lesbianfantasyxxx.com,modporntube.com,pornexpanse.com,pornokeep.com,pussytubeebony.com,tubesex.me,vintagesexpass.com,voyeur-pornvideos.com,voyeurspyporn.com,voyeurxxxfree.com,xxxtubenote.com#$#abort-on-property-read check98769837289173; hide-if-matches-xpath 'id("invideo_data")|id("invideo_data_mobile")|//div[iframe[contains(@src,"/content2/lib/")]]'
 pornflixhd.com#$#replace-argument document.getElementById 0 prerollData prerollData_off; prevent-element-src-loading iframe /[/]sn[/]pr[/]/; prevent-window-open _blank 2 obj
 vsembed.com#$#json-prune data.ads_load
+gamepadla.com##.padList > .gamepadCard:not([data-slug])
+gamepadla.com##.pMain ~ div:not([class])[style*="aspect-ratio"]
+gamepadla.com##.pMain:has(> .relative > div:empty)
+gamepadla.com#$#abort-current-inline-script document.querySelector attachShadow
 ! Video ads
 3movs.com#$#override-property-read adman_preroll_disabled 1
 xhamster.*,xhamster1.desi,xhamster2.com,xhamster3.com,xhamster19.com,xhaccess.com,xhopen.com,xhbig.com,xhvid.com,xhtotal.com,xhofficial.com,xhspot.com,megaxh.com#$#replace-xhr-response <Ad <Xd VAST
@@ -4060,6 +4072,7 @@ onvista.de#$#replace-fetch-response '"scopeCode":"DISPLAY"' '"scopeCode":"X"'
 ||xnxx-sexfilme.com/*==/^$domain=xnxx-sexfilme.com
 ||xnxx-sexfilme.com/*froload.js?v=2^$domain=xnxx-sexfilme.com
 ||pushpad.xyz^$third-party,domain=xnxx-sexfilme.com
+chip.de##a:not([class]):not([id]):has(> span img[src*="quadro.burda-forward.de/ctf/"])
 ! *** abp-filters-anti-cv:hebrew.txt ***
 ! #CV-890
 sheee.co.il,walla.co.il##iframe[id]:not([src])[frameborder="0"][scrolling="no"]:not(#rufous-sandbox)
