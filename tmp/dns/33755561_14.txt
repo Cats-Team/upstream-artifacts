@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/14.txt
-! Checksum: bwfkyeuaY1RSMYZcBULq1g
-! Diff-Path: ../patches/14/14-s-1797077724-3600.patch
+! Checksum: q3r6v27ab03BCrFMizyWRA
+! Diff-Path: ../patches/14/14-s-1797160324-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.89.68
-! TimeUpdated: 2026-12-12T12:12:48+00:00
+! Version: 2.2.89.70
+! TimeUpdated: 2026-12-13T11:09:15+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2688,6 +2688,8 @@ sklep-ppoz.pl,dobreliski.pl,blueservice-shop.pl,wagner-polska.com.pl,dofirmy.pl,
 !
 ! NOTE: Regular rules
 !
+growfood.pro#%#//scriptlet('trusted-click-element', '.cookie-banner__btn--accept', '', '300')
+nius.de#%#//scriptlet('trusted-click-element', '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll', '', '300')
 kaspersky.com###root > main > div[class^="_shell"] > div[class^="_root"]:has(> div[class^="_container"] > p > a[href^="https://www.kaspersky.com/third-party-tracking"])
 norwaycar.com##.et-cookie-banner
 gamingonlinux.com#%#//scriptlet('trusted-set-cookie-reload', 'gol_youtube_consent', 'yup')
@@ -20421,6 +20423,11 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249184
+growfood.pro#@#.cookie-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/249388
+! Embedded socials not working
+@@||consent.cookiebot.com/uc.js$domain=nius.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249468
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=philips.de
 @@||cdn.cookielaw.org/consent/*.json$domain=philips.de
@@ -28245,7 +28252,7 @@ dmax.de#@#.showads
 express.co.uk,androidpolice.com#@#.div-gpt-ad
 fr.de,innsalzach24.de,bgland24.de#@#div[id^="traffective-ad-"]
 game-debate.com#@#.sponsored-ad
-globalnews.ca#@#.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
+globalnews.ca#@#.ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)
 haberturk.com#@#.div-gpt-ad
 hardware.info#@#.advertorial
 hgtv.com#@#.container > .ads
@@ -58664,6 +58671,10 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+haaretz.com##.fe-button-ruler
+nius.de##.px-promo-inset
+nius.de#$#.fixed.inset-0 { display: none !important; }
+nius.de#$#html { overflow: auto !important; }
 zarplata-online.ru##div[class^="ContentHTML_root__"] > blockquote:has(> div[class^="Redblock_root__"] a[href^="https://buh.action.group/podpiska/zarplata-online/bill/"])
 azerbusiness.az##.page-home > section.academy--home
 azerbusiness.az##.promo
