@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/4.txt
-! Checksum: KnBh7+VRFJ6j3GUx1dj4LA
-! Diff-Path: ../patches/4/4-s-1797322525-3600.patch
+! Checksum: uX8Pzi3yM1XO4rgZ10RBSQ
+! Diff-Path: ../patches/4/4-s-1797358476-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.36.53
-! TimeUpdated: 2026-12-15T08:13:53+00:00
+! Version: 2.1.36.56
+! TimeUpdated: 2026-12-15T18:13:11+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -346,7 +346,6 @@ latestcracked.com#$#.onp-sl-signin-locker { display: none!important; }
 psdfreebies.com#$#.onp-locker-call { display: block!important; }
 warezcrack.net#$#.onp-sl-content > [data-lock-id^="onpLock"] { display: block!important; }
 0lik.ru##.onp-sl-outer-wrap
-0lik.ru$replace=/locker:{\s+timer:\s'\d\d'/locker: { timer: '1'/
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247977
 city.ichihara.chiba.jp#$#.col_evaluation { flex: 0 0 100% !important; max-width: 75% !important; }
@@ -670,6 +669,11 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+officelife.by##.article__share_new
+meetingplanner.pl##li.icons--fb
+meetingplanner.pl##li.icons--x-tw
+meetingplanner.pl##li.icons--in
+fujitv.co.jp#$#.sns_btn_area > a[class$="_btn"] { visibility: hidden !important; height: 0 !important; }
 comments.ua##.article-footer-meta__share
 zn.ua##.zn\:site-social-box
 automaton-media.com##div[data-type="accordion-component"]:has(.a2a_button_share)
@@ -8965,7 +8969,7 @@ acm.org##.rlist > li[title="Share"]
 lifehacker.ru##div[class*="footer__share"]
 lifehacker.ru##.article-card-actions__share
 538.nl##div[data-testid="socialShare"]
-gadgetsnow.com,timesofindia.indiatimes.com##div[data-socialshare]
+gadgetsnow.com##div[data-socialshare]
 timesofindia.indiatimes.com##.ga-headlines + div[style^="top:"]
 indulgexpress.com##.facebook_timeline
 jn.pt##div[class^="mrec-"]
@@ -16794,6 +16798,9 @@ bomb01.com#$#.modal-open { overflow: visible!important; }
 ! Bad:  @@||example.org^$stealth (should be in AdGuard Base - allowlist_stealth.txt)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249535
+fujitv.co.jp#@#a[href*="http://twitter.com/share"]
+fujitv.co.jp#@#a[href*="//www.facebook.com/share.php"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247311
 audacy.com#@#.share-facebook
 audacy.com#@#.share-twitter
