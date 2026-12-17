@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/4.txt
-! Checksum: jVrYLICMhW1eUuTc1Rnsqw
-! Diff-Path: ../patches/4/4-s-1797448184-3600.patch
+! Checksum: rafP3wZXC/1p/wyRMHKzEw
+! Diff-Path: ../patches/4/4-s-1797505797-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.36.64
-! TimeUpdated: 2026-12-16T19:08:39+00:00
+! Version: 2.1.36.68
+! TimeUpdated: 2026-12-17T11:08:32+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -669,6 +669,7 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+toseicorp.co.jp##.m-link-share
 thejakartapost.com##.tjp-sticky-popup--share
 boxcard.jp##.share-reward-wrap
 5play.app##.sharefunc
@@ -769,7 +770,7 @@ paypayfleamarket.yahoo.co.jp##.SocialButton
 animax.co.jp##.special-detail-main__share
 shioyamikan.jp##.l-single-content__share
 earth-trek.co.jp##.blog__detail__sns
-aiwa-auto.co.jp##.post__sns
+juzan.co.jp,aiwa-auto.co.jp##.post__sns
 tokyu.co.jp##.-bottom-gap-none
 hondamobility-minamikanto.co.jp##.CMS-blog-share
 weszlo.com##.post-buttons > a[href^="mailto:?"]
@@ -3027,7 +3028,7 @@ b17.ru##span[title="Поделиться"]
 xronos.gr##.addtoany-node
 elsiglodedurango.com.mx##aside > .comparte
 canal26.com##.flex-shrink-0:has(path[d*=".603 1.628l-6.718 3.12a2.499"])
-liverpoolfc.com,buywholefoodsonline.co.uk,sovsport.ru,drive.com.au,portafolio.co##div[class^="share-"]
+emo.or.jp,liverpoolfc.com,buywholefoodsonline.co.uk,sovsport.ru,drive.com.au,portafolio.co##div[class^="share-"]
 iranintl.com,leedsunited.com,brentfordfc.com##div[class*="_share"]
 camhub.cc##.col > div.btn-holder:has(> a.btn > i > svg.icon-share)
 oantagonista.com.br##.post-interna__content__compartilhamento
@@ -6222,7 +6223,7 @@ eco.sapo.pt##.meta__block ul.social
 eco.sapo.pt##.meta__share-link
 trackmusik.fr##.bShare > span
 forbes.ru#?#article[id^="article"] > div[class^="_"] > div[class^="_"] > div[class^="_"] > div:not([class]) > div[class] div[class^="_"] > button[type="button"]
-recruit-nichinoken-kansai.jp,bugun.uz##.blog__share
+bitsight.com,recruit-nichinoken-kansai.jp,bugun.uz##.blog__share
 empflix.com###share-dropdown
 infopedia.pt##.partilharContainer
 ispazio.net##.bunyad-instagram-feed

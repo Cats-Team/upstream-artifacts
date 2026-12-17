@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/3.txt
-! Checksum: VmDk9ikwyC5sIGe1w4piKQ
-! Diff-Path: ../patches/3/3-s-1797469895-3600.patch
+! Checksum: SfVoeIxWhJ31p3aYbKWVhQ
+! Diff-Path: ../patches/3/3-s-1797505795-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.12
-! TimeUpdated: 2026-12-17T01:10:03+00:00
+! Version: 2.1.18.16
+! TimeUpdated: 2026-12-17T11:08:23+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -566,6 +566,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||rtbtrackie.com^
 ||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
@@ -118622,6 +118623,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
 ||nelo2-col.navercorp.com^
@@ -534383,6 +534385,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+/wp-content/pa-t.js^
 /.bunny-shield/bd/bunnyprint.js^
 /fdn/bootstrap/|$script
 /wp-json/mc-jtt/v1/o|
@@ -535244,6 +535247,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||api.seel.com/gateway/frontend/api/push-event|
+getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
+||getmatch.ru/api/analytics/
 ||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
@@ -545069,6 +545075,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://x.com/etsujiro/status/2133302847160897602
+@@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
 @@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720
@@ -551417,6 +551425,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||rememberdiscussion.com^
 ||remixbistro.com^
 ||remixslot.com^
+||remoterange.com^
 ||rentinfinity.com^
 ||rentinfrared.com^
 ||rentpenny.com^
@@ -552236,6 +552245,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||wellgroomedapparel.com^
 ||wellgroomedhydrant.com^
 ||wellscopy.com^
+||wentasunder.com^
 ||westsideglobe.com^
 ||whimsicalcanyon.com^
 ||whimsicalgrove.com^
