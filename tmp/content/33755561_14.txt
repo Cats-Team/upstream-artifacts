@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/14.txt
-! Checksum: wzkfN8MHZXxaCFW7Kde3JA
-! Diff-Path: ../patches/14/14-s-1797433895-3600.patch
+! Checksum: Bwii5Vk2BQm8BDj0ogCAKw
+! Diff-Path: ../patches/14/14-s-1797448181-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.12
-! TimeUpdated: 2026-12-16T15:08:13+00:00
+! Version: 2.2.90.15
+! TimeUpdated: 2026-12-16T19:07:30+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -3299,6 +3299,7 @@ bunq.com##div[aria-labelledby^="modal-cookies-dialog-heading-"]
 isratrip.net###it-consent
 petri.com###enlivy-kit-preferences
 schwebebad-dresden.de###privacyBackground
+jacob.de#%#//scriptlet('trusted-click-element', '#dr_cookie_banner_container div.cc-compliance > a.cc-deny', '', '2000')
 netz-noe.at,world4you.com#%#//scriptlet('trusted-click-element', '#dr_cookie_banner_container div.cc-compliance > a.cc-deny')
 orthopaedische-praxis-krauss.de,correioscelular.com.br,rezzil.com,cleanlabelproject.org###cookiez-banner
 egrz.ru##app-policy-panel
@@ -20469,6 +20470,9 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249965
+jacob.de#@#.cc-banner
+jacob.de#@#.cookie-popup-overlay
 ! nordbayern.de - broken social embed
 @@||b.delivery.consentmanager.net/delivery/cmp.php$domain=nordbayern.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249488
@@ -34417,7 +34421,7 @@ mainichi.jp###pi-pc-all-footerfix
 mainichi.jp##div[id^="pi-"][id$="-article-slidein"]
 mainichi.jp###pi-sp-all-popup
 bild.de##.inactivity-layer
-bild.de##.inactivity
+petbook.de,techbook.de,fitbook.de,myhomebook.de,bild.de##.inactivity
 bild.de#$#body > .cover { display: none !important; }
 bild.de#$#.no-scroll { overflow: visible !important; }
 kirche-und-leben.de##.test-paywall-overlay
@@ -39049,7 +39053,7 @@ aol.com#$#.banner-active { margin-top: 0 !important; }
 !
 ! common names
 ! ###newsletter
-mintnation.pl,usnews.com,business-punk.com,gamebook.pl,golem.de,lecrabeinfo.net,air-journal.fr,sachsen-therme.de,visit-koblenz.de,omr.com,enikos.gr,haribo.com,farmaciasdesimilares.com,applesfera.com,xatakamovil.com,scientificamerican.com,inderes.fi,food.com,voidzero.dev,joindns4.eu,forum.golem.de,draculatheme.com,milanjovanovic.tech,finalspark.com,gamesradar.com,vimeo.com,bestmovie.it,fujinkoron.jp,territoriosamsung.com,lpnt.fr,casabrutus.com,ginzamag.com,lepoint.fr,itpro.com,epe.es,net.hr,phenomenalworld.org,rynek-rolny.pl,imore.com,hgtv.ca,coachweb.com,opendemocracy.net,fangamer.jp,tvtechnology.com,dartagnan.com,corumhaber.net,blog.pragmaticengineer.com,github.blog,nilesoft.org,heizsparer.de,zonaturistica.com,cphpost.dk,lodzkisport.pl,xetra-gold.com,karamangundem.com,lidskae.by,gibchess.com,cinestaan.com,mpbrinquedos.com.br,ladenzeile.at,thewordfinder.com,pbs.org,creditcards.com,antyweb.pl,master-and-more.de,frag-mutti.de,eurowag.com,picmix.com,bloggif.com,asgoodasnew.de,haber50.com,forumsamochodowe.pl,apollographql.com###newsletter
+jacob.de,mintnation.pl,usnews.com,business-punk.com,gamebook.pl,golem.de,lecrabeinfo.net,air-journal.fr,sachsen-therme.de,visit-koblenz.de,omr.com,enikos.gr,haribo.com,farmaciasdesimilares.com,applesfera.com,xatakamovil.com,scientificamerican.com,inderes.fi,food.com,voidzero.dev,joindns4.eu,forum.golem.de,draculatheme.com,milanjovanovic.tech,finalspark.com,gamesradar.com,vimeo.com,bestmovie.it,fujinkoron.jp,territoriosamsung.com,lpnt.fr,casabrutus.com,ginzamag.com,lepoint.fr,itpro.com,epe.es,net.hr,phenomenalworld.org,rynek-rolny.pl,imore.com,hgtv.ca,coachweb.com,opendemocracy.net,fangamer.jp,tvtechnology.com,dartagnan.com,corumhaber.net,blog.pragmaticengineer.com,github.blog,nilesoft.org,heizsparer.de,zonaturistica.com,cphpost.dk,lodzkisport.pl,xetra-gold.com,karamangundem.com,lidskae.by,gibchess.com,cinestaan.com,mpbrinquedos.com.br,ladenzeile.at,thewordfinder.com,pbs.org,creditcards.com,antyweb.pl,master-and-more.de,frag-mutti.de,eurowag.com,picmix.com,bloggif.com,asgoodasnew.de,haber50.com,forumsamochodowe.pl,apollographql.com###newsletter
 ! ##.newsletter-form
 meteoweb.eu,v-dem.net,hurriyet.com.tr,rosenthal.de,kiwico.com,tennisuptodate.com,publicapis.io,businessinsider.nl,usmagazine.com,visualstudiomagazine.com,goldsguide.com,frandroid.com,tennismajors.com,blog.google,timkadlec.com,braziljournal.com,leroymerlin.ro,sketchbook.com,confianca.com.br,buson.com.br,haberturk.com,mel.fm,washingtonpost.com,belsat.eu,economist.com,gitlab.com##.newsletter-form
 ! ##.newsletter
@@ -39099,6 +39103,9 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+jacob.de#$#.js-pseudo-modal { display: none !important; }
+jacob.de#$#.modal-backdrop { display: none !important; }
+jacob.de#$#body { overflow: auto !important; }
 thejakartapost.com##.tjp-preferred-source-btn
 comss.ru###gsrc
 livingetc.com,petsradar.com,whattowatch.com,horseandhound.co.uk,idealhome.co.uk,wallpaper.com,cyclingnews.com,whathifi.com,decanter.com,t3.com,homesandgardens.com,countrylife.co.uk,gardeningknowhow.com,nexttv.com,realhomes.com,shortlist.com,goodto.com##.exit-intent
@@ -42692,6 +42699,7 @@ redgol.cl##.whatsapp-link
 abc.es###sectionCintilloABC
 vtomske.ru##.container-md:has(> div.mb-20 > div.material-follow-us)
 petbook.de,techbook.de,fitbook.de,myhomebook.de###la-paperboy-widget
+petbook.de,techbook.de,fitbook.de,myhomebook.de##.fig--embed:has(> .embed:only-child > .embed__wrapper:only-child > iframe[src^="https://resources-production.la.welt.de/la-paperboy-widget/"]:only-child)
 wellandgood.com##.emailSignup-borderRadius
 pbs.org##.subscribe__form-wrapper
 pbs.org#%#//scriptlet('set-cookie', 'popupIsClosed', '1')
@@ -50345,6 +50353,7 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+translate.yandex.ru###downloadAppBanner
 boxcard.jp##.blog-app-promo
 boxcard.jp###dynamic-app-store-link
 ksta.de##div[aria-label="App promo banner"]
@@ -58783,6 +58792,8 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+cian.ru##ul[class*="newbuilding-recommendations"] > li:has(> div > div[data-testid="NewbuildingBanner"])
+cian.ru##button[data-testid="PurchaseGiftRecommendation"]
 gamemakers.jp##a.banner:not([href^="https://hr.geeq.co.jp/"]):not([href^="https://www.amazon.co.jp/"])
 gamemakers.jp##.l-home-hero-markee
 gamemakers.jp##.l-home-article-banner
