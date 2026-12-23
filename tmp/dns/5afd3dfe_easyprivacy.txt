@@ -1,9 +1,9 @@
 ! url: https://easylist-downloads.adblockplus.org/easyprivacy.txt
 [Adblock Plus 1.1]
-! Checksum: VK7O/fKJpiGSNohWm9xHzQ
-! Version: 202612231252
+! Checksum: OYFbXJ1X+kovymXlKy221Q
+! Version: 202612232222
 ! Title: EasyPrivacy
-! Last modified: 23 Dec 2026 12:52 UTC
+! Last modified: 23 Dec 2026 22:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -12437,6 +12437,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.datamanager.co.kr/0/tcsdm.js
 ||cdn.onetag.co.kr/0/tcs.js
 ||cm-exchange.toast.com^
+||collect.daangn.com^
 ||dadispapi.gmarket.co.kr^
 ||dco.coupang.com^
 ||dtr-onsite-feed.datarize.ai^
@@ -54644,11 +54645,16 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 !---------- Korean ----------
 !
 @@||naver.net/wcslog.js$domain=fragpunk.com|m.tv.naver.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||ssl.pstatic.net/sstatic/sdyn.js$script,domain=search.naver.com
 !
 !---------- Latvian ----------
 !
 @@||gemius.pl/gplayer.js$script,third-party
+!
+!---------- Croatian --------
+!
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 !
 !---------- Macedonian ----------
 !
