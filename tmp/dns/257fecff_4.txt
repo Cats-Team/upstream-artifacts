@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/4.txt
-! Checksum: I+63jyflj0dzuQoPJRoo1w
-! Diff-Path: ../patches/4/4-s-1798175556-3600.patch
+! Checksum: Fc069W/oM6gslfoObo86Nw
+! Diff-Path: ../patches/4/4-s-1798225839-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.37.5
-! TimeUpdated: 2026-12-25T05:10:29+00:00
+! Version: 2.1.37.7
+! TimeUpdated: 2026-12-25T19:09:12+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -669,6 +669,7 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+jpn.nec.com##.str-inner > div[id^="NFI-insertHtml_"]:has(div.comp-sns)
 ouest-france.fr##.su-share
 shinfdn.org##div._p1m > div.box:has(> div > a[href^="https://www.facebook.com/sharer/sharer.php"])
 valyuta.az##main div.border-t:has(> h3 + div > a[href^="https://www.facebook.com/sharer/sharer.php"])
@@ -11553,7 +11554,7 @@ courrier.jp,makeup.com.ua,thisismoney.co.uk##.fb
 makeup.com.ua##.gp
 obltv.ru##.soc-group-block
 inn.co.il##.Top > span > a[class^="icon-"][href]
-style.potepan.com,vogue.com.cn,forms.yandex.*,victoriassecret.com.tr,foodnavigator.com,abcnews.go.com,inn.co.il##.Share
+lequipe.fr,style.potepan.com,vogue.com.cn,forms.yandex.*,victoriassecret.com.tr,foodnavigator.com,abcnews.go.com,inn.co.il##.Share
 procomputer.su##.tm-sidebar-b > div[class="uk-panel uk-panel-box uk-hidden-medium uk-hidden-small"]:last-child
 procomputer.su##.likes-block_right
 sp-mapple.jp,elespanol.com##.singlePostShare
