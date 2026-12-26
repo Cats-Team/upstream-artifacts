@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/3.txt
-! Checksum: 8arvnhBICfH3HE2Wt6iNrg
-! Diff-Path: ../patches/3/3-s-1798283410-3600.patch
+! Checksum: +M202t8bUwaEnxY8u1uEjQ
+! Diff-Path: ../patches/3/3-s-1798315835-3600.patch
 ! Title: AdGuard Tracking Protection filter
 ! Description: The most comprehensive list of various online counters and web analytics tools. Use this filter if you do not want your actions on the Internet to be tracked.
-! Version: 2.1.18.89
-! TimeUpdated: 2026-12-26T11:08:30+00:00
+! Version: 2.1.18.93
+! TimeUpdated: 2026-12-26T20:08:57+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -534442,6 +534442,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||nasubi-no-oniwa.com/daitai/measure.js
 ||sourceforge.net/software/visit?
 ||gtahub.st/_r/api/track|
 ||api.atomicmail.io/v*/users/analytics/
@@ -548858,6 +548859,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||baskettexture.com^
 ||bastingart.com^
 ||bathchannel.com
+||bathchannel.com^
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^
@@ -549728,6 +549730,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
+||funwithamber.com^
 ||furiousvinyl.com^
 ||furryfork.com^
 ||fusedcontent.com^
@@ -549938,6 +549941,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||hypnoticwound.com^
 ||hystericalcloth.com^
 ||hystericalfinger.com^
+||icebinder.com^
 ||icywinter.com^
 ||ideamornings.com^
 ||idlecollect.com^
@@ -550066,6 +550070,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||landwestern.com^
 ||largebrass.com^
 ||largetony.com^
+||lashparlor.com^
 ||lastanonymous.com^
 ||lasttaco.com^
 ||laughcloth.com^
@@ -550103,6 +550108,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||limitowl.com^
 ||limotrolley.com^
 ||linkmil.com^
+||linkpremiere.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -550174,6 +550180,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||maliciousmusic.com^
 ||manamoment.com^
 ||manateemotors.com^
+||mandalafairy.com^
 ||mangamad.com^
 ||manilazoo.com^
 ||mansempire.com^
