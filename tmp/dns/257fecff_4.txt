@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/4.txt
-! Checksum: Vqa/HUKrmkIPyGaVqo/MpA
-! Diff-Path: ../patches/4/4-s-1798495880-3600.patch
+! Checksum: VdpkKHcUF3542YYKLMumUQ
+! Diff-Path: ../patches/4/4-s-1798539023-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.37.13
-! TimeUpdated: 2026-12-28T22:10:02+00:00
+! Version: 2.1.37.16
+! TimeUpdated: 2026-12-29T10:09:23+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -669,6 +669,8 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+x.com##div[data-share-menu] > div[class] > div > div[role="menuitem"]:has(> span[class] > svg > use[href^="#icon-share"])
+dualshockers.com##.ds-article-hero__share
 heraldo.es##.c-detail__share
 mamanoko.jp##.p-articleSocialButtons
 nenga.yu-bin.jp##.sidebar_sns
@@ -13221,7 +13223,7 @@ usatoday.com##.inline-share-tools
 blog.milliyet.com.tr##.innerShare
 ft.com##.insideArticleShare
 cumhuriyet.com.tr##.instela-share-button
-aap.org,nba.com,hotline.ua,shpock.com##.item-share
+rophim10.tv,aap.org,nba.com,hotline.ua,shpock.com##.item-share
 thehill.com##.item-shares
 rambler.ru##.j-social
 slashdot.org##.janrainSocialPlaceholder
