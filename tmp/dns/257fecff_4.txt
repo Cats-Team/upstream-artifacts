@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/4.txt
-! Checksum: VdpkKHcUF3542YYKLMumUQ
-! Diff-Path: ../patches/4/4-s-1798539023-3600.patch
+! Checksum: h3/UmbEuffFHq4hOTnYZ6g
+! Diff-Path: ../patches/4/4-s-1798632777-3600.patch
 ! Title: AdGuard Social Media filter
 ! Description: Filter for social media widgets such as 'Like' and 'Share' buttons and more.
-! Version: 2.1.37.16
-! TimeUpdated: 2026-12-29T10:09:23+00:00
+! Version: 2.1.37.19
+! TimeUpdated: 2026-12-30T12:11:52+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -669,6 +669,8 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+volkswagen-group.com,volkswagen-newsroom.com##.icon-button--container[bs-popover="social_links"]
+planeta.ru##div[class^="campaign-header-share-module__social"]
 x.com##div[data-share-menu] > div[class] > div > div[role="menuitem"]:has(> span[class] > svg > use[href^="#icon-share"])
 dualshockers.com##.ds-article-hero__share
 heraldo.es##.c-detail__share
@@ -6725,7 +6727,6 @@ honeys-onlineshop.com###goods_sns_button
 stripe-club.com##.cmn-share
 freaksstore.com##.share-sns-section
 wakudoki.ne.jp###productSNS
-indiatimes.com,m.timesofindia.com##.mob-share-button
 cecile.co.jp##.sp-sharearea
 github.com##.readme-sharing
 band.com.br,quiz.community.fmworld.net,nsp.ru##app-share
@@ -8971,7 +8972,6 @@ abi.de##.teile
 prnews.pl##.prne-socials
 getdigital.de##.fbslideout
 oggusto.com##.sharing .sharing-ogs
-timesofindia.indiatimes.com##div[data-bottomsocialshare]
 kurashi-no.jp##.c-shares
 kurashi-no.jp##.p-sns-share-fixed
 g-enews.com##.vlt_share
