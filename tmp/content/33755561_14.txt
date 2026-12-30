@@ -1,10 +1,10 @@
 ! url: https://filters.adtidy.org/windows/filters/14.txt
-! Checksum: B719hDUF8mKWS7uLTLzjpQ
-! Diff-Path: ../patches/14/14-s-1798549903-3600.patch
+! Checksum: mmyBnugSVMBp709ItKGNcg
+! Diff-Path: ../patches/14/14-s-1798582168-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.53
-! TimeUpdated: 2026-12-29T13:09:10+00:00
+! Version: 2.2.91.60
+! TimeUpdated: 2026-12-29T22:07:33+00:00
 ! Expires: 12 hours (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2621,7 +2621,7 @@ cmp.tek.no,cmp.e24.no,cmp.minmote.no,cmp.vg.no,cdn.privacy-mgmt.com#%#//scriptle
 everyfoods.ch,tommycafe.pl,wedkarski.com,thestraight.com.au,codesandbox.io,damota.me,pracazarogiem.pl,pracezarohem.cz,pracazarohom.sk,seduo.*#%#//scriptlet('remove-class', 'force--consent|show--consent', 'html')
 ||cdn.jsdelivr.net/npm/@lmc-eu/cookie-consent-manager$domain=teamio.com
 ! orestbida/cookieconsent
-/cookieconsent.$domain=qrcodemonkey.net|wedos.com|scssoft.com|umino.io|sklep.ledlumen.pl|megasobota.pl|emunia.pl|proxmox.com|glowing.com|medicalonline.jp|shop.wagnardsoft.com|funmix.pl|mokaunited.com|liki24.ro|cerrahpasa.iuc.edu.tr|fatfish.pl|artamon.cz|markat.com.pl|itpizzalasporto.plateform.app|jagadzet.pl|saphysio.co.za|fragisse.pl|myluxury24.pl|stormcloudfight.pl|sklep.meble-ruchome.pl|meble-ruchome.pl|cyber-shop.pl|ht-dron.pl|akuakcesoria.pl|cutt.ly|dzapk.com|offiziellecharts.de|euroskat.com|rc-team.pl|robimytv.pl
+/cookieconsent.$domain=qrcodemonkey.net|wedos.com|scssoft.com|umino.io|sklep.ledlumen.pl|megasobota.pl|emunia.pl|proxmox.com|glowing.com|medicalonline.jp|shop.wagnardsoft.com|funmix.pl|mokaunited.com|liki24.ro|cerrahpasa.iuc.edu.tr|fatfish.pl|artamon.cz|markat.com.pl|itpizzalasporto.plateform.app|jagadzet.pl|saphysio.co.za|fragisse.pl|myluxury24.pl|stormcloudfight.pl|sklep.meble-ruchome.pl|meble-ruchome.pl|cyber-shop.pl|ht-dron.pl|akuakcesoria.pl|cutt.ly|dzapk.com|offiziellecharts.de|euroskat.com|rc-team.pl|robimytv.pl|seedshirt.de
 ! GitBook instances
 shop.brandmenj.com,help.lurker.tv,help.zenky.io,docs.powershelluniversal.com,docs.snyk.io,docs.keeper.io,developers.deepl.com##[aria-label="Cookies"]
 !
@@ -2699,6 +2699,8 @@ sklep.fipro.pl,popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppo
 !
 ! NOTE: Regular rules
 !
+||corgea.com/_astro/consent-manager.
+linkedin.com###sdui-google-one-tap-consent-wrapper
 ||bad-saarow.de/modules/contrib/loom_cookie/
 reyoho.ru##.wf-cookie-bar
 baden-wuerttemberg.de##.default-modal__overlay
@@ -2766,7 +2768,7 @@ chipsaway.co.uk#$#.cookie-modal { display: none !important; }
 chipsaway.co.uk#$#.cookie-modal-shown { overflow: auto !important; }
 vr-ff.de#%#//scriptlet('trusted-click-element', 'button.consent-actions__btn--decline')
 ||soymarketingultra.com/wp-content/themes/astra-child/assets/mu-consent.js
-shop.lunacy.ru,commo.yandex.ru,alice.yandex.ru##div[data-testid="CookieAgreement"]
+shop.lapochka.team,shop.lunacy.ru,commo.yandex.ru,alice.yandex.ru##div[data-testid="CookieAgreement"]
 snusblast.co.uk###sts-cookie-consent-banner
 getmatch.ru##div[class^="landing-cookie-banner-module"]
 ||amatulli.de/theme/*/js/arv-consent-tool/
@@ -11592,7 +11594,7 @@ suslusozluk.com#$##lightsout { display: none!important; }
 attac.de,kan-therm.com#$#html { overflow: auto !important; position: unset !important; }
 frankfurt.de,attac.de,kan-therm.com#$#.reveal-overlay { display: none !important; }
 tadmar.pl##.cookies-accept-info
-1-ofd.ru,permira.com,cartetika.ru,imperialorchestra.ru,scan.com.ru,checkscan.ru,mondlicht-studios.de,re-books.ru,practicum.com,jush.pl##body .t972__banner
+lapochka.team,1-ofd.ru,permira.com,cartetika.ru,imperialorchestra.ru,scan.com.ru,checkscan.ru,mondlicht-studios.de,re-books.ru,practicum.com,jush.pl##body .t972__banner
 coi.gov.pl,odrabiamy.pl,interacty.me##div[class^="CookiesBanner_"]
 discoverychannel.com.tr###dni-notifications
 trademachines.de##.tm-cookie-dialog-root
@@ -20532,6 +20534,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250870
+@@||cdn.cookielaw.org/consent/$domain=payback.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250533
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=assetstore.unity.com
 @@||cdn.cookielaw.org/consent/*.json$domain=assetstore.unity.com
@@ -39204,6 +39208,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+sparhandy.de,deinhandy.de##.MuiContainer-disableGutters:has(> div:only-child > div:only-child > article:only-child > .card-type-bannerCompact:only-child > a[href^="https://api.whatsapp.com"])
 macrobusiness.com.au##button[aria-label*="preferred source on Google"]
 dartsnieuws.com##div.fixed.inset-0:has(button[data-modal-toggle="authentication-modal"][aria-label="Sluiten"])
 game8.co##a[href^="https://www.youtube.com/@game8reviews"]
@@ -40141,7 +40146,7 @@ jcp.or.jp###header_banner
 manofmany.com##.mom-hidden-auth:has(> div[class] form > input[name="email"])
 manofmany.com##div.grid > div.mom-border:has(> div[class] > div.grid > a[href^="https://profile.google.com/cp/"])
 tob.news##.spc-social-follow-inline
-engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
+slashfilm.com,engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
 insider-gaming.com##.entry-content > figure.wp-block-embed ~ p:has(> a[href^="https://insider-gaming.com/subscribe"])
 marca.com##a[href^="https://www.google.es/preferences/source?q="]
 deview.co.jp##.to-lineguide-link
@@ -41587,7 +41592,7 @@ efsyn.gr##body > div[id^="popup-"]:has(iframe[src^="https://link.argoncrm.com/wi
 prmira.ru##.tg-banner_mobile
 prmira.ru##.matter-after > .typo-class
 prmira.ru##.matter-after > div:not([class]):not([role]):has(> div[class^="Subscribe_subscribe"])
-pasqualepillitteri.it,reich-der-spiele.de##aside[aria-label="Newsletter"]
+howpremium.com,pasqualepillitteri.it,reich-der-spiele.de##aside[aria-label="Newsletter"]
 thefoodieaffair.com##.optin-fd
 themediterraneandish.com##.block-newsletter-share
 feedmephoebe.com##.ck-yellow
@@ -46555,7 +46560,7 @@ elespectador.com##.Button_googleAlert
 elespectador.com##.BannerNewsletter
 semana.com##.footer-google-news
 jooble.org##div[data-test-name="_subscriptionWidget"]
-creativespirits.info###exit-intent
+datenrettungsspezialist.de,creativespirits.info###exit-intent
 sloanreview.mit.edu##.welcome-box
 ukrinform.*##.projectsBlock
 lotto.it#$#.newletterModal { display: none !important; }
@@ -50511,6 +50516,7 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+patreon.com##._SmFFW_buttonContainer
 faz.net##.cp-popup-content[data-title="KK-App"]
 startpage.com##.hero-bottom-promos
 jobcrawls.com##.jc-app-banner
@@ -58985,6 +58991,8 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+fireload.com###file-content > div.file-container > div.cta:has(span.action > a[href="/upgrade"])
+thewrap.com##.site-header__promo-banner
 inagamingtv293.com###watermark
 gazeta.press##.b_header-promo_banner
 pochta.ru###tracking_right_history
